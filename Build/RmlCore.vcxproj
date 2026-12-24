@@ -272,9 +272,10 @@
       <Optimization>Disabled</Optimization>
       <RuntimeLibrary>MultiThreadedDebugDLL</RuntimeLibrary>
       <RuntimeTypeInfo>true</RuntimeTypeInfo>
+      <LanguageStandard>stdcpp17</LanguageStandard>
       <UseFullPaths>false</UseFullPaths>
       <WarningLevel>Level1</WarningLevel>
-      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;RMLUI_VERSION="6.2";RMLUI_CORE_EXPORTS;RMLUI_FONT_ENGINE_FREETYPE;N_RMLUI_LOTTIE_PLUGIN;RMLUI_SVG_PLUGIN;LUNASVG_BUILD_STATIC;_CRT_SECURE_NO_WARNINGS;CMAKE_INTDIR="Debug"</PreprocessorDefinitions>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;RMLUI_VERSION="6.3";RMLUI_CORE_EXPORTS;RMLUI_FONT_ENGINE_FREETYPE;N_RMLUI_LOTTIE_PLUGIN;RMLUI_SVG_PLUGIN;LUNASVG_BUILD_STATIC;_CRT_SECURE_NO_WARNINGS;CMAKE_INTDIR="Debug"</PreprocessorDefinitions>
       <ObjectFileName>$(IntDir)</ObjectFileName>
       <OmitFramePointers>false</OmitFramePointers>
       <EnableEnhancedInstructionSet>AdvancedVectorExtensions2</EnableEnhancedInstructionSet>
@@ -329,9 +330,10 @@
       <Optimization>Disabled</Optimization>
       <RuntimeLibrary>MultiThreadedDebugDLL</RuntimeLibrary>
       <RuntimeTypeInfo>true</RuntimeTypeInfo>
+      <LanguageStandard>stdcpp17</LanguageStandard>
       <UseFullPaths>false</UseFullPaths>
       <WarningLevel>Level4</WarningLevel>
-      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;RMLUI_VERSION="6.2";RMLUI_CORE_EXPORTS;RMLUI_FONT_ENGINE_FREETYPE;RMLUI_LOTTIE_PLUGIN;RMLUI_SVG_PLUGIN;_CRT_SECURE_NO_WARNINGS;CMAKE_INTDIR="Debug"</PreprocessorDefinitions>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;RMLUI_VERSION="6.3";RMLUI_CORE_EXPORTS;RMLUI_FONT_ENGINE_FREETYPE;RMLUI_LOTTIE_PLUGIN;RMLUI_SVG_PLUGIN;_CRT_SECURE_NO_WARNINGS;CMAKE_INTDIR="Debug"</PreprocessorDefinitions>
       <ObjectFileName>$(IntDir)</ObjectFileName>
     </ClCompile>
     <ResourceCompile>
@@ -373,6 +375,7 @@
       <Optimization>Disabled</Optimization>
       <RuntimeLibrary>MultiThreadedDebugDLL</RuntimeLibrary>
       <RuntimeTypeInfo>true</RuntimeTypeInfo>
+      <LanguageStandard>stdcpp17</LanguageStandard>
       <UseFullPaths>false</UseFullPaths>
       <WarningLevel>Level4</WarningLevel>
       <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;_CRT_SECURE_NO_WARNINGS;RMLUI_VERSION="5.1-dev";CMAKE_INTDIR="Debug";RmlCore_EXPORTS</PreprocessorDefinitions>
@@ -415,9 +418,10 @@
       <Optimization>MaxSpeed</Optimization>
       <RuntimeLibrary>MultiThreadedDLL</RuntimeLibrary>
       <RuntimeTypeInfo>true</RuntimeTypeInfo>
+      <LanguageStandard>stdcpp17</LanguageStandard>
       <UseFullPaths>false</UseFullPaths>
       <WarningLevel>Level4</WarningLevel>
-      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;RMLUI_VERSION="6.2";RMLUI_CORE_EXPORTS;RMLUI_FONT_ENGINE_FREETYPE;N_RMLUI_LOTTIE_PLUGIN;N_RMLUI_SVG_PLUGIN;NDEBUG;_CRT_SECURE_NO_WARNINGS;CMAKE_INTDIR="Release"</PreprocessorDefinitions>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;RMLUI_VERSION="6.3";RMLUI_CORE_EXPORTS;RMLUI_FONT_ENGINE_FREETYPE;N_RMLUI_LOTTIE_PLUGIN;N_RMLUI_SVG_PLUGIN;NDEBUG;_CRT_SECURE_NO_WARNINGS;CMAKE_INTDIR="Release"</PreprocessorDefinitions>
       <ObjectFileName>$(IntDir)</ObjectFileName>
       <DebugInformationFormat>
       </DebugInformationFormat>
@@ -474,9 +478,10 @@
       <Optimization>MaxSpeed</Optimization>
       <RuntimeLibrary>MultiThreadedDLL</RuntimeLibrary>
       <RuntimeTypeInfo>true</RuntimeTypeInfo>
+      <LanguageStandard>stdcpp17</LanguageStandard>
       <UseFullPaths>false</UseFullPaths>
       <WarningLevel>Level4</WarningLevel>
-      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;RMLUI_VERSION="6.2";RMLUI_CORE_EXPORTS;RMLUI_FONT_ENGINE_FREETYPE;RMLUI_LOTTIE_PLUGIN;RMLUI_SVG_PLUGIN;NDEBUG;_CRT_SECURE_NO_WARNINGS;CMAKE_INTDIR="Release"</PreprocessorDefinitions>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;RMLUI_VERSION="6.3";RMLUI_CORE_EXPORTS;RMLUI_FONT_ENGINE_FREETYPE;RMLUI_LOTTIE_PLUGIN;RMLUI_SVG_PLUGIN;NDEBUG;_CRT_SECURE_NO_WARNINGS;CMAKE_INTDIR="Release"</PreprocessorDefinitions>
       <ObjectFileName>$(IntDir)</ObjectFileName>
       <DebugInformationFormat>
       </DebugInformationFormat>
@@ -518,6 +523,7 @@
       <Optimization>MaxSpeed</Optimization>
       <RuntimeLibrary>MultiThreadedDLL</RuntimeLibrary>
       <RuntimeTypeInfo>true</RuntimeTypeInfo>
+      <LanguageStandard>stdcpp17</LanguageStandard>
       <UseFullPaths>false</UseFullPaths>
       <WarningLevel>Level4</WarningLevel>
       <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;NDEBUG;_CRT_SECURE_NO_WARNINGS;RMLUI_VERSION="5.1-dev";CMAKE_INTDIR="Release";RmlCore_EXPORTS</PreprocessorDefinitions>
@@ -562,9 +568,10 @@
       <Optimization>MinSpace</Optimization>
       <RuntimeLibrary>MultiThreadedDLL</RuntimeLibrary>
       <RuntimeTypeInfo>true</RuntimeTypeInfo>
+      <LanguageStandard>stdcpp17</LanguageStandard>
       <UseFullPaths>false</UseFullPaths>
       <WarningLevel>Level4</WarningLevel>
-      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;RMLUI_VERSION="6.2";RMLUI_CORE_EXPORTS;RMLUI_FONT_ENGINE_FREETYPE;N_RMLUI_LOTTIE_PLUGIN;N_RMLUI_SVG_PLUGIN;NDEBUG;_CRT_SECURE_NO_WARNINGS;CMAKE_INTDIR="MinSizeRel"</PreprocessorDefinitions>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;RMLUI_VERSION="6.3";RMLUI_CORE_EXPORTS;RMLUI_FONT_ENGINE_FREETYPE;N_RMLUI_LOTTIE_PLUGIN;N_RMLUI_SVG_PLUGIN;NDEBUG;_CRT_SECURE_NO_WARNINGS;CMAKE_INTDIR="MinSizeRel"</PreprocessorDefinitions>
       <ObjectFileName>$(IntDir)</ObjectFileName>
       <DebugInformationFormat>
       </DebugInformationFormat>
@@ -606,9 +613,10 @@
       <Optimization>MinSpace</Optimization>
       <RuntimeLibrary>MultiThreadedDLL</RuntimeLibrary>
       <RuntimeTypeInfo>true</RuntimeTypeInfo>
+      <LanguageStandard>stdcpp17</LanguageStandard>
       <UseFullPaths>false</UseFullPaths>
       <WarningLevel>Level4</WarningLevel>
-      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;RMLUI_VERSION="6.2";RMLUI_CORE_EXPORTS;RMLUI_FONT_ENGINE_FREETYPE;RMLUI_LOTTIE_PLUGIN;RMLUI_SVG_PLUGIN;NDEBUG;_CRT_SECURE_NO_WARNINGS;CMAKE_INTDIR="MinSizeRel"</PreprocessorDefinitions>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;RMLUI_VERSION="6.3";RMLUI_CORE_EXPORTS;RMLUI_FONT_ENGINE_FREETYPE;RMLUI_LOTTIE_PLUGIN;RMLUI_SVG_PLUGIN;NDEBUG;_CRT_SECURE_NO_WARNINGS;CMAKE_INTDIR="MinSizeRel"</PreprocessorDefinitions>
       <ObjectFileName>$(IntDir)</ObjectFileName>
       <DebugInformationFormat>
       </DebugInformationFormat>
@@ -650,6 +658,7 @@
       <Optimization>MinSpace</Optimization>
       <RuntimeLibrary>MultiThreadedDLL</RuntimeLibrary>
       <RuntimeTypeInfo>true</RuntimeTypeInfo>
+      <LanguageStandard>stdcpp17</LanguageStandard>
       <UseFullPaths>false</UseFullPaths>
       <WarningLevel>Level4</WarningLevel>
       <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;NDEBUG;_CRT_SECURE_NO_WARNINGS;RMLUI_VERSION="5.1-dev";CMAKE_INTDIR="MinSizeRel";RmlCore_EXPORTS</PreprocessorDefinitions>
@@ -695,9 +704,10 @@
       <Optimization>MaxSpeed</Optimization>
       <RuntimeLibrary>MultiThreadedDLL</RuntimeLibrary>
       <RuntimeTypeInfo>true</RuntimeTypeInfo>
+      <LanguageStandard>stdcpp17</LanguageStandard>
       <UseFullPaths>false</UseFullPaths>
       <WarningLevel>Level4</WarningLevel>
-      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;RMLUI_VERSION="6.2";RMLUI_CORE_EXPORTS;RMLUI_FONT_ENGINE_FREETYPE;N_RMLUI_LOTTIE_PLUGIN;RMLUI_SVG_PLUGIN;LUNASVG_BUILD_STATIC;NDEBUG;_CRT_SECURE_NO_WARNINGS;CMAKE_INTDIR="RelWithDebInfo"</PreprocessorDefinitions>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;RMLUI_VERSION="6.3";RMLUI_CORE_EXPORTS;RMLUI_FONT_ENGINE_FREETYPE;N_RMLUI_LOTTIE_PLUGIN;RMLUI_SVG_PLUGIN;LUNASVG_BUILD_STATIC;NDEBUG;_CRT_SECURE_NO_WARNINGS;CMAKE_INTDIR="RelWithDebInfo"</PreprocessorDefinitions>
       <ObjectFileName>$(IntDir)</ObjectFileName>
       <IntrinsicFunctions>true</IntrinsicFunctions>
       <FavorSizeOrSpeed>Speed</FavorSizeOrSpeed>
@@ -752,9 +762,10 @@
       <Optimization>MaxSpeed</Optimization>
       <RuntimeLibrary>MultiThreadedDLL</RuntimeLibrary>
       <RuntimeTypeInfo>true</RuntimeTypeInfo>
+      <LanguageStandard>stdcpp17</LanguageStandard>
       <UseFullPaths>false</UseFullPaths>
       <WarningLevel>Level4</WarningLevel>
-      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;RMLUI_VERSION="6.2";RMLUI_CORE_EXPORTS;RMLUI_FONT_ENGINE_FREETYPE;RMLUI_LOTTIE_PLUGIN;RMLUI_SVG_PLUGIN;NDEBUG;_CRT_SECURE_NO_WARNINGS;CMAKE_INTDIR="RelWithDebInfo"</PreprocessorDefinitions>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;RMLUI_VERSION="6.3";RMLUI_CORE_EXPORTS;RMLUI_FONT_ENGINE_FREETYPE;RMLUI_LOTTIE_PLUGIN;RMLUI_SVG_PLUGIN;NDEBUG;_CRT_SECURE_NO_WARNINGS;CMAKE_INTDIR="RelWithDebInfo"</PreprocessorDefinitions>
       <ObjectFileName>$(IntDir)</ObjectFileName>
     </ClCompile>
     <ResourceCompile>
@@ -795,6 +806,7 @@
       <Optimization>MaxSpeed</Optimization>
       <RuntimeLibrary>MultiThreadedDLL</RuntimeLibrary>
       <RuntimeTypeInfo>true</RuntimeTypeInfo>
+      <LanguageStandard>stdcpp17</LanguageStandard>
       <UseFullPaths>false</UseFullPaths>
       <WarningLevel>Level4</WarningLevel>
       <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;NDEBUG;_CRT_SECURE_NO_WARNINGS;RMLUI_VERSION="5.1-dev";CMAKE_INTDIR="RelWithDebInfo";RmlCore_EXPORTS</PreprocessorDefinitions>
@@ -982,6 +994,7 @@
     <ClCompile Include="..\Source\Core\RenderInterfaceCompatibility.cpp" />
     <ClCompile Include="..\Source\Core\RenderManager.cpp" />
     <ClCompile Include="..\Source\Core\RenderManagerAccess.cpp" />
+    <ClCompile Include="..\Source\Core\ScriptInterface.cpp" />
     <ClCompile Include="..\Source\Core\ScrollController.cpp" />
     <ClCompile Include="..\Source\Core\Spritesheet.cpp" />
     <ClCompile Include="..\Source\Core\Stream.cpp" />

@@ -536,6 +536,9 @@
     <ClCompile Include="..\Source\Core\RenderManagerAccess.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>
+    <ClCompile Include="..\Source\Core\ScriptInterface.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
     <ClCompile Include="..\Source\Core\ScrollController.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>
