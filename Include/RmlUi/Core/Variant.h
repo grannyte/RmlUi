@@ -137,6 +137,15 @@ private:
 	template <typename T, typename = std::enable_if_t<std::is_enum<T>::value>>
 	void Set(const T value);
 
+	/// Forwards an integer type that matches none of the overloads above (long on Windows) to the one of its size and sign.
+	template <typename T, typename std::enable_if_t<std::is_integral<T>::value && (sizeof(T) >= sizeof(int)), int> = 0>
+	void Set(const T value)
+	{
+		using Signed = std::conditional_t<sizeof(T) == sizeof(int), int, int64_t>;
+		using Unsigned = std::conditional_t<sizeof(T) == sizeof(int), unsigned int, uint64_t>;
+		Set(static_cast<std::conditional_t<std::is_signed<T>::value, Signed, Unsigned>>(value));
+	}
+
 	static constexpr size_t LOCAL_DATA_SIZE = (sizeof(TransitionList) > sizeof(String) ? sizeof(TransitionList) : sizeof(String));
 
 	Type type = NONE;
